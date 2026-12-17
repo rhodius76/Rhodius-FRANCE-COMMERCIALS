@@ -1,0 +1,297 @@
+{
+ "agents": [
+  {
+   "color": "#4f81bd",
+   "company": "Rhodius France, 602",
+   "contacts": [
+    {
+     "mail": "",
+     "n": "Majid Outski",
+     "role": "Responsable commercial",
+     "tel": ""
+    }
+   ],
+   "id": "out",
+   "name": "Majid Outski",
+   "zone": ""
+  },
+  {
+   "color": "#b8a96a",
+   "company": "Synergie Business, 603",
+   "contacts": [
+    {
+     "mail": "",
+     "n": "Hervé Thieser",
+     "role": "",
+     "tel": ""
+    }
+   ],
+   "id": "thi",
+   "name": "Hervé Thieser",
+   "zone": ""
+  },
+  {
+   "color": "#5fd0dc",
+   "company": "Christophe Houlé SARL, 608",
+   "contacts": [
+    {
+     "mail": "",
+     "n": "Christophe Houlé",
+     "role": "",
+     "tel": ""
+    }
+   ],
+   "id": "hou",
+   "name": "FRANCOIS GOUILLARD",
+   "zone": ""
+  },
+  {
+   "color": "#f29a9a",
+   "company": "Hirn Représentation, 611",
+   "contacts": [
+    {
+     "mail": "",
+     "n": "Rodolphe Hirn",
+     "role": "",
+     "tel": ""
+    }
+   ],
+   "id": "hir",
+   "name": "Rodolphe Hirn",
+   "zone": ""
+  },
+  {
+   "color": "#f6c49a",
+   "company": "BC2F SAS, 612",
+   "contacts": [
+    {
+     "mail": "",
+     "n": "François Chetaille",
+     "role": "",
+     "tel": ""
+    }
+   ],
+   "id": "che",
+   "name": "François Chetaille",
+   "zone": ""
+  },
+  {
+   "color": "#7a9a3c",
+   "company": "Faraudo, 615",
+   "contacts": [
+    {
+     "mail": "",
+     "n": "Thierry Rotival",
+     "role": "",
+     "tel": ""
+    },
+    {
+     "mail": "",
+     "n": "Julien Caron",
+     "role": "",
+     "tel": ""
+    },
+    {
+     "mail": "",
+     "n": "Gilles Dumortier",
+     "role": "ADV support client",
+     "tel": ""
+    }
+   ],
+   "id": "far",
+   "name": "Thierry Rotival",
+   "zone": ""
+  },
+  {
+   "color": "#9aa3ad",
+   "company": "Grandjouan Frères, 617 + 616",
+   "contacts": [
+    {
+     "mail": "",
+     "n": "Thierry Corre",
+     "role": "Région Normandie",
+     "tel": ""
+    },
+    {
+     "mail": "",
+     "n": "STEPHANE LEGOAS",
+     "role": "Région Centre",
+     "tel": ""
+    }
+   ],
+   "id": "gra",
+   "name": "Thierry Corre",
+   "zone": ""
+  },
+  {
+   "color": "#8e6cc0",
+   "company": "Rhodius France",
+   "contacts": [
+    {
+     "mail": "",
+     "n": "Céline Guillon",
+     "role": "Responsable ADV",
+     "tel": ""
+    }
+   ],
+   "id": "cg",
+   "name": "Céline Guillon",
+   "zone": "Corse, Algérie, Maroc, Tunisie"
+  },
+  {
+   "color": "#f39200",
+   "company": "Filiale",
+   "contacts": [
+    {
+     "mail": "",
+     "n": "Celine Guilon",
+     "role": "Responsable de filiale",
+     "tel": ""
+    },
+    {
+     "mail": "",
+     "n": "Julien Alvarez",
+     "role": "Démonstrateur / Expert technique",
+     "tel": ""
+    },
+    {
+     "mail": "",
+     "n": "Naema Leleu",
+     "role": "Assistante ADV",
+     "tel": ""
+    }
+   ],
+   "id": "tea",
+   "name": "Rhodius France team",
+   "zone": ""
+  },
+  {
+   "color": "#2f8f83",
+   "company": "CFE (export)",
+   "contacts": [
+    {
+     "mail": "",
+     "n": "FLORIAN VERGE",
+     "role": "",
+     "tel": ""
+    }
+   ],
+   "id": "cfe",
+   "name": "FLORIAN VERGE",
+   "zone": "Sénégal, Côte d’Ivoire, Mali, Mauritanie"
+  },
+  {
+   "color": "#c0603f",
+   "company": "COPRODEX (export)",
+   "contacts": [
+    {
+     "mail": "",
+     "n": "Philippe Couvillers",
+     "role": "",
+     "tel": ""
+    }
+   ],
+   "id": "cop",
+   "name": "Philippe Couvillers",
+   "zone": "DOM TOM"
+  }
+ ],
+ "depts": {
+  "01": "far",
+  "02": "hou",
+  "03": "far",
+  "04": "out",
+  "05": "out",
+  "06": "out",
+  "07": "far",
+  "08": "che",
+  "09": "out",
+  "10": "che",
+  "11": "out",
+  "12": "out",
+  "13": "out",
+  "14": "gra",
+  "15": "out",
+  "16": "out",
+  "17": "out",
+  "18": "gra",
+  "19": "out",
+  "21": "che",
+  "22": "hir",
+  "23": "gra",
+  "24": "out",
+  "25": "che",
+  "26": "far",
+  "27": "gra",
+  "28": "gra",
+  "29": "hir",
+  "2A": "cg",
+  "2B": "cg",
+  "30": "out",
+  "31": "out",
+  "32": "out",
+  "33": "out",
+  "34": "out",
+  "35": "hir",
+  "36": "gra",
+  "37": "gra",
+  "38": "far",
+  "39": "che",
+  "40": "out",
+  "41": "gra",
+  "42": "far",
+  "43": "far",
+  "44": "hir",
+  "45": "gra",
+  "46": "out",
+  "47": "out",
+  "48": "out",
+  "49": "hir",
+  "50": "gra",
+  "51": "che",
+  "52": "che",
+  "53": "hir",
+  "54": "che",
+  "55": "che",
+  "56": "hir",
+  "57": "che",
+  "58": "gra",
+  "59": "hou",
+  "60": "hou",
+  "61": "gra",
+  "62": "hou",
+  "63": "far",
+  "64": "out",
+  "65": "out",
+  "66": "out",
+  "67": "che",
+  "68": "che",
+  "69": "far",
+  "70": "che",
+  "71": "far",
+  "72": "hir",
+  "73": "far",
+  "74": "far",
+  "75": "thi",
+  "76": "gra",
+  "77": "thi",
+  "78": "thi",
+  "79": "hir",
+  "80": "hou",
+  "81": "out",
+  "82": "out",
+  "83": "out",
+  "84": "out",
+  "85": "hir",
+  "86": "hir",
+  "87": "out",
+  "88": "che",
+  "89": "che",
+  "90": "che",
+  "91": "thi",
+  "92": "thi",
+  "93": "thi",
+  "94": "thi",
+  "95": "thi"
+ }
+}
